@@ -1,0 +1,48 @@
+---
+import appleTouchIcon from '../assets/apple-touch-icon.png';
+import favicon32 from '../assets/favicon-32x32.png';
+import favicon16 from '../assets/favicon-16x16.png';
+import android512 from '../assets/android-chrome-512x512.png';
+import android192 from '../assets/android-chrome-192x192.png';
+import faviconICO from '../assets/favicon.ico';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" type="image/x-icon" href={faviconICO} />
+		<link rel="icon" type="image/png" sizes="32x32" href={favicon32.src} />
+		<link rel="icon" type="image/png" sizes="16x16" href={favicon16.src} />
+		<link rel="apple-touch-icon" sizes="180x180" href={appleTouchIcon.src} />
+		<link rel="icon" type="image/png" sizes="192x192" href={android192.src} />
+		<link rel="icon" type="image/png" sizes="512x512" href={android512.src} />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content="SATC - Still Alive Trump Coin" />
+		<meta name="keywords" content="SATC, Still Alive Trump Coin, Trump, Alive, Meme, Coin, Memcoin, Roadmap" />
+		<meta name="author" content="Crockchain" />
+		<meta name="robots" content="index, follow" />
+		<meta name="googlebot" content="index, follow" />
+		<meta name="google" content="notranslate" />
+		<meta name="google-site-verification" content="google-site-verification=google-site-verification" />
+		<title>SATC - Still Alive Trump Coin</title>
+	</head>
+	<body>
+		<slot />
+	</body>
+</html>
+
+<style>
+	html,
+	body {
+		margin: 0;
+		width: 100%;
+		height: 100%;
+	}
+</style>
+
+<style is:global>
+	@import "tailwindcss";
+</style>

@@ -1,0 +1,124 @@
+---
+import Layout from '../layouts/Layout.astro';
+import trump from '../assets/trump.webp';
+
+---
+
+<Layout>
+  <main class="relative min-h-screen bg-neutral-950 text-neutral-100 overflow-hidden">
+    <img src={trump.src} width={trump.width} height={trump.height} alt="" aria-hidden="true" class="pointer-events-none select-none absolute -bottom-6 right-0 w-[60vw] max-w-[720px] opacity-20 md:opacity-30" />
+
+    <div class="pointer-events-none absolute inset-0 z-10 flex flex-col items-center justify-center gap-2">
+      <div class="text-white/10 text-7xl sm:text-8xl md:text-9xl font-black uppercase tracking-tight leading-none">Alive</div>
+      <div class="text-white/10 text-7xl sm:text-8xl md:text-9xl font-black uppercase tracking-tight leading-none">Alive</div>
+      <div class="text-white/10 text-7xl sm:text-8xl md:text-9xl font-black uppercase tracking-tight leading-none">Alive</div>
+      <div class="text-white/10 text-7xl sm:text-8xl md:text-9xl font-black uppercase tracking-tight leading-none">Alive</div>
+    </div>
+
+    <section class="relative z-20 mx-auto max-w-4xl px-4 py-16">
+      <header class="mb-10 text-center">
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight">
+          SATC Roadmap — <span class="text-rose-400">Сделаем мемкоины грейт егейн</span>
+        </h1>
+        <p class="mt-3 text-neutral-400">Still Alive Trump Coin — satc.press</p>
+      </header>
+
+      <div class="space-y-10">
+        <div class="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-6">
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📍</span>
+            <div>
+              <h2 class="text-xl font-bold">Фаза 0 — Воскрешение (Resurrection Phase)</h2>
+              <p class="mt-1 text-neutral-300">“Трамп воскрес!” — Трамп снова с нами, и мемкоины тоже.</p>
+              <ul class="mt-4 space-y-2 text-neutral-200 list-disc pl-5">
+                <li>🪙 Генерация токена $SATC</li>
+                <li>📣 Запуск Telegram-канала и 𝕏</li>
+                <li>🔗 Выкуп домена satc.press</li>
+                <li>🗺️ Публикация временного лендинга с роадмапом</li>
+                <li>🛠️ Подготовка полноценного сайта</li>
+                <li>📦 Завозим контент</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-6">
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📍</span>
+            <div>
+              <h2 class="text-xl font-bold">Фаза 1 — Возвращение (Phoenix Phase)</h2>
+              <p class="mt-1 text-neutral-300">“Воистину воскрес!” — и готовится к рейду!</p>
+              <div class="mt-4 space-y-3">
+                <p class="font-medium">🌐 Запуск сайта satc.press</p>
+                <ul class="list-disc pl-5 space-y-1 text-neutral-200">
+                  <li>📑 Разделы: Инфо о токене, Инструкции, Токеномика, Новостная лента</li>
+                  <li>📰 Контент: мемы, статьи, разоблачения фейковых новостей, новости по состоянию Трампа</li>
+                </ul>
+                <p class="font-medium">📣 Публичная механика:</p>
+                <ul class="list-disc pl-5 space-y-1 text-neutral-200">
+                  <li>💸 Каждая новость или подтверждение, что Трамп жив = откуп по значимости. Отправка ссылки или скриншота через Telegram-бот, чат</li>
+                  <li>🏆 Конкурс на лучший мем о “воскрешении” Трампа — 10 TON</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-6">
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📍</span>
+            <div>
+              <h2 class="text-xl font-bold">Фаза 2 — Рейды и откупы (Retaliation Phase)</h2>
+              <p class="mt-1 text-neutral-300">“Готовимся к DEX”</p>
+              <ul class="mt-4 space-y-2 text-neutral-200 list-disc pl-5">
+                <li>💰 Постоянные откупы по каждой новой инфоповодной волне</li>
+                <li>🎯 Запуск серии соцсетевых рейдов</li>
+                <li>📢 Участие в крипто- и мем-коммьюнити, шилл, реклама</li>
+                <li>🎁 Конкурсы на розыгрыш TON — контент, покупка, размер ордера</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-neutral-800 bg-neutral-900/40 p-6">
+          <div class="flex items-start gap-3">
+            <span class="text-2xl">📍</span>
+            <div>
+              <h2 class="text-xl font-bold">Фаза 3 — Империя Мемов (Great Meme Again Phase)</h2>
+              <p class="mt-1 text-neutral-300">“Мы делаем мемкоины грейт егейн.” - Запуск регулярного SATC-контента</p>
+              <ul class="mt-4 space-y-2 text-neutral-200 list-disc pl-5">
+                <li>📺 Мемы</li>
+                <li>🌪 Мем-дайджесты</li>
+                <li>🎲 NFT-серия “Trump Resurrection Chronicles”</li>
+                <li>🧱 Интеграция с DEX, дашборд, Telegram-бот</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="mt-12 text-center text-sm text-neutral-500">
+        <div class="mb-6">
+          <a
+            href="https://t.me/blum/app?startapp=memepadjetton_SATC_nmoUQ-ref_Zk7Mpgo7l8"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center gap-2 rounded-full bg-rose-500 px-5 py-2 font-semibold text-white hover:bg-rose-400 focus:outline-none focus:ring-2 focus:ring-rose-300"
+          >
+            Купить $SATC в Blum
+          </a>
+        </div>
+
+        <nav class="mb-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-neutral-300">
+          <a href="https://t.me/still_alive_trump_coin" target="_blank" rel="noopener noreferrer" class="underline decoration-neutral-700 hover:text-white hover:decoration-white">Official channel</a>
+          <span class="text-neutral-600">•</span>
+          <a href="https://t.me/still_alive_trump_coin_en" target="_blank" rel="noopener noreferrer" class="underline decoration-neutral-700 hover:text-white hover:decoration-white">English version</a>
+          <span class="text-neutral-600">•</span>
+          <a href="https://t.me/still_alive_trump_coin_chat" target="_blank" rel="noopener noreferrer" class="underline decoration-neutral-700 hover:text-white hover:decoration-white">General chat</a>
+        </nav>
+
+        SATC — Still Alive Trump Coin · Blum · 2025
+      </footer>
+    </section>
+  </main>
+</Layout>
